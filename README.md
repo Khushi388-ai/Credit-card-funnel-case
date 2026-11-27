@@ -1,6 +1,6 @@
 # Credit Card Application Funnel (India): Where Do Applicants Drop Out?
 
-**Day 3 of a 15-day Business Analysis Case Study Challenge** | Author: Khushi Singh
+**Day 4 of a 15-day Business Analysis Case Study Challenge** | Author: Khushi Singh
 Skill shown: process mapping (swimlane), funnel analysis and bottleneck testing.
 
 Independent learning project using public information and labelled assumptions. Not affiliated with American Express or any card issuer. Issuers do not publish stage-level funnel data, so every funnel rate here is an assumption for learning.
